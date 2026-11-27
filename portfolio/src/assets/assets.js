@@ -14,6 +14,10 @@ import trad from "./trad.png";
 import memoji from "./memoji.png";
 import codeeditor from "./codeeditor.png";
 import app from "./app.png";
+import rag from "./rag.svg";
+import jobqueue from "./jobqueue.svg";
+import matchtocollege from "./matchtocollege.svg";
+
 export const assets = {
   logo,
   dropdown_icon,
@@ -26,5 +30,8 @@ export const assets = {
   prog,
   menu_icon,
   ai,
+  rag,
+  jobqueue,
+  matchtocollege,
   logos: [Image1, Image2, Image3, Image4],
 };

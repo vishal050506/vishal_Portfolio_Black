@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Grid Pattern -->
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="420" x2="800" y2="420"/>
+    <line x1="100" y1="0" x2="100" y2="480"/>
+    <line x1="200" y1="0" x2="200" y2="480"/>
+    <line x1="300" y1="0" x2="300" y2="480"/>
+    <line x1="400" y1="0" x2="400" y2="480"/>
+    <line x1="500" y1="0" x2="500" y2="480"/>
+    <line x1="600" y1="0" x2="600" y2="480"/>
+    <line x1="700" y1="0" x2="700" y2="480"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="40" y="30" width="720" height="420" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  
+  <!-- Header Bar -->
+  <path d="M 40,46 A 16,16 0 0,1 56,30 L 744,30 A 16,16 0 0,1 760,46 L 760,75 L 40,75 Z" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="65" cy="52" r="5.5" fill="#ef4444"/>
+  <circle cx="85" cy="52" r="5.5" fill="#eab308"/>
+  <circle cx="105" cy="52" r="5.5" fill="#22c55e"/>
+
+  <text x="135" y="57" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">RAG Document Intelligence &amp; Q&amp;A Hub</text>
+  <rect x="620" y="42" width="120" height="22" rx="11" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+  <circle cx="633" cy="53" r="3.5" fill="#34d399"/>
+  <text x="643" y="57" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Vector DB Live</text>
+
+  <!-- Left Sidebar (Documents) -->
+  <rect x="58" y="90" width="190" height="340" rx="10" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+  <text x="72" y="115" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="0.5">INDEXED CORPUS</text>
+  
+  <!-- Doc item 1 -->
+  <rect x="68" y="130" width="170" height="48" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+  <rect x="78" y="142" width="24" height="24" rx="4" fill="#1d4ed8"/>
+  <text x="85" y="159" fill="#ffffff" font-family="monospace" font-size="12" font-weight="bold">AI</text>
+  <text x="110" y="149" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">research_paper.pdf</text>
+  <text x="110" y="166" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">1,420 Vectors • Ready</text>
+
+  <!-- Doc item 2 -->
+  <rect x="68" y="188" width="170" height="48" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <rect x="78" y="200" width="24" height="24" rx="4" fill="#374151"/>
+  <text x="83" y="217" fill="#9ca3af" font-family="monospace" font-size="11">DOC</text>
+  <text x="110" y="207" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">financial_q3.docx</text>
+  <text x="110" y="224" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">860 Vectors • Ready</text>
+
+  <!-- Doc item 3 -->
+  <rect x="68" y="246" width="170" height="48" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <rect x="78" y="258" width="24" height="24" rx="4" fill="#374151"/>
+  <text x="85" y="275" fill="#9ca3af" font-family="monospace" font-size="11">KB</text>
+  <text x="110" y="265" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">api_specifications.md</text>
+  <text x="110" y="282" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">540 Vectors • Ready</text>
+
+  <!-- Main Q&A Area -->
+  <!-- Query Bar -->
+  <rect x="264" y="90" width="478" height="46" rx="10" fill="#090d16" stroke="#3b82f6" stroke-width="1.5"/>
+  <circle cx="286" cy="113" r="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+  <line x1="291" y1="118" x2="298" y2="125" stroke="#3b82f6" stroke-width="2"/>
+  <text x="310" y="118" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">What are the latency metrics for semantic chunk retrieval?</text>
+  
+  <rect x="670" y="98" width="62" height="30" rx="6" fill="#2563eb"/>
+  <text x="683" y="118" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Query</text>
+
+  <!-- Retrieval Context Pill -->
+  <rect x="264" y="148" width="478" height="32" rx="6" fill="#1e1b4b" stroke="#4338ca" stroke-width="1"/>
+  <text x="278" y="169" fill="#a5b4fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">⚡ Cosine Similarity: 0.942 | 3 Chunks Retrieved | Model: text-embedding-3-small</text>
+
+  <!-- Response Card -->
+  <rect x="264" y="192" width="478" height="180" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  
+  <rect x="280" y="206" width="70" height="20" rx="4" fill="#1e293b"/>
+  <text x="287" y="220" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="bold">AI ANSWER</text>
+  
+  <text x="280" y="246" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">Based on Section 4.2 of the technical documentation:</text>
+  
+  <text x="280" y="272" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">• Median semantic retrieval latency is <tspan fill="#38bdf8" font-weight="bold">18ms</tspan> using HNSW vector indexing.</text>
+  <text x="280" y="294" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">• Top-K reranking filters the 15 nearest vectors down to 3 relevant contexts.</text>
+  <text x="280" y="316" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">• End-to-end streaming response starts at <tspan fill="#34d399" font-weight="bold">210ms TTFT</tspan> with OpenAI gpt-4o-mini.</text>
+
+  <!-- Streaming cursor -->
+  <rect x="580" y="306" width="8" height="14" fill="#38bdf8"/>
+
+  <!-- Footer Badges -->
+  <rect x="264" y="388" width="88" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="274" y="405" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Next.js 15</text>
+
+  <rect x="360" y="388" width="82" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="370" y="405" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Node.js</text>
+
+  <rect x="450" y="388" width="94" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="460" y="405" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Vector DB</text>
+
+  <rect x="552" y="388" width="98" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="562" y="405" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">OpenAI API</text>
+
+  <rect x="658" y="388" width="84" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="668" y="405" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">RAG Flow</text>
+</svg>

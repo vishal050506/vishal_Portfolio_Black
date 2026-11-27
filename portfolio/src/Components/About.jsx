@@ -14,14 +14,16 @@ const AboutMe = () => {
           <h2 className="text-3xl md:text-5xl font-bold">
             More about <em className="italic text-gray-500">myself</em>
           </h2>
-          <p className="text-lg text-gray-400">
-            I'm <strong>Vishal Verma</strong>, a Full Stack Developer skilled in
-            the MERN stack (MongoDB, Express.js, React, Node.js) for building
-            scalable web apps. I specialize in creating responsive UIs with
-            React and efficient backend APIs with Node and Express. I also use
-            React Native to develop cross-platform mobile apps. My work spans
-            e-commerce platforms, chatbots, and IoT-based apps. I'm passionate
-            about clean code and solving real-world problems.
+          <p className="text-lg text-gray-400 leading-relaxed">
+            I'm <strong>Vishal</strong>, a Full-Stack Developer with 2+ years of
+            experience building scalable web applications using{" "}
+            <span className="text-white font-medium">React.js, Next.js, Node.js, Express.js, and MongoDB</span>.
+            Skilled in REST API design, JWT authentication, Redis caching, and
+            asynchronous background processing with BullMQ. I also engineer AI-powered
+            solutions using{" "}
+            <span className="text-white font-medium">RAG pipelines, Vector Databases, and the OpenAI API</span>,
+            alongside developing cross-platform mobile applications with React Native.
+            Passionate about high performance, clean architecture, and building production-ready software.
           </p>
 
           {/* Buttons */}

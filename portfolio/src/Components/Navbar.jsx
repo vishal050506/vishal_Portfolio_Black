@@ -1,10 +1,25 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { assets } from "../assets/assets";
 import { NavLink } from "react-router-dom";
 import { CiMenuBurger } from "react-icons/ci";
 
 const Navbar = () => {
   const [visible, setVisible] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const totalHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+      if (totalHeight > 0) {
+        const progress = (window.scrollY / totalHeight) * 100;
+        setScrollProgress(Math.min(100, Math.max(0, progress)));
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <div className="fixed top-0 left-0 right-0 z-50 bg-black">
@@ -62,7 +77,7 @@ const Navbar = () => {
         <div className="flex items-center gap-6">
           <div className="tag-box mt-2 ml-4 hidden sm:block">
             <a
-              href="https://drive.google.com/file/d/1mckMyZyqicqguF-KWsHck9ARar3mNWXO/view?usp=sharing"
+              href="https://drive.google.com/file/d/1PjHB3pXZAXJk_TXN8VJuaCEpNxBDs_ha/view?usp=share_link"
               target="_blank"
               rel="noopener noreferrer"
               className="tag"
@@ -149,7 +164,7 @@ const Navbar = () => {
             </a>
             <div className="tag-box py-2">
               <a
-                href="https://drive.google.com/file/d/1mckMyZyqicqguF-KWsHck9ARar3mNWXO/view?usp=sharing"
+                href="https://drive.google.com/file/d/1PjHB3pXZAXJk_TXN8VJuaCEpNxBDs_ha/view?usp=share_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tag"
@@ -160,6 +175,14 @@ const Navbar = () => {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Interactive Scroll Progress Indicator */}
+      <div className="w-full h-[2px] bg-white/5">
+        <div
+          className="h-full bg-gradient-to-r from-blue-600 via-cyan-400 to-indigo-500 shadow-[0_0_10px_rgba(56,189,248,0.7)] transition-all duration-75"
+          style={{ width: `${scrollProgress}%` }}
+        />
       </div>
     </div>
   );

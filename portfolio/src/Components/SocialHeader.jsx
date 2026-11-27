@@ -13,8 +13,8 @@ const SocialHeader = () => {
       >
         <img src={logo} alt="Logo" className="w-10 h-10" />
         <div className="text-center md:text-left">
-          <h1 className="text-lg font-semibold">Vishal Verma</h1>
-          <p className="text-gray-400 text-sm">Software Developer</p>
+          <h1 className="text-lg font-semibold">Vishal</h1>
+          <p className="text-gray-400 text-sm">Full-Stack Developer</p>
         </div>
       </div>
 

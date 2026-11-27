@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="m2cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d"/>
+      <stop offset="50%" stop-color="#0c192c"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="m2cHeaderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="m2cCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="m2cShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="url(#m2cBg)"/>
+  
+  <!-- Subtle Grid Pattern -->
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="420" x2="800" y2="420"/>
+    <line x1="100" y1="0" x2="100" y2="480"/>
+    <line x1="200" y1="0" x2="200" y2="480"/>
+    <line x1="300" y1="0" x2="300" y2="480"/>
+    <line x1="400" y1="0" x2="400" y2="480"/>
+    <line x1="500" y1="0" x2="500" y2="480"/>
+    <line x1="600" y1="0" x2="600" y2="480"/>
+    <line x1="700" y1="0" x2="700" y2="480"/>
+  </g>
+
+  <!-- Window Frame -->
+  <rect x="40" y="30" width="720" height="420" rx="16" fill="url(#m2cCardGrad)" stroke="#334155" stroke-width="1.5" filter="url(#m2cShadow)"/>
+  
+  <!-- Header Bar -->
+  <path d="M 40,46 A 16,16 0 0,1 56,30 L 744,30 A 16,16 0 0,1 760,46 L 760,75 L 40,75 Z" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="65" cy="52" r="5.5" fill="#ef4444"/>
+  <circle cx="85" cy="52" r="5.5" fill="#eab308"/>
+  <circle cx="105" cy="52" r="5.5" fill="#22c55e"/>
+
+  <!-- Browser URL bar -->
+  <rect x="130" y="42" width="460" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="145" cy="54" r="3.5" fill="#38bdf8"/>
+  <text x="156" y="58" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">https://matchtocollege.com</text>
+
+  <!-- Live Status Badge -->
+  <rect x="615" y="42" width="125" height="22" rx="11" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+  <circle cx="628" cy="53" r="3.5" fill="#34d399"/>
+  <text x="638" y="57" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Production Live</text>
+
+  <!-- Hero Banner inside Web App -->
+  <rect x="65" y="92" width="670" height="135" rx="12" fill="#0b1329" stroke="#1d4ed8" stroke-width="1.2"/>
+  
+  <rect x="85" y="108" width="110" height="22" rx="11" fill="url(#m2cHeaderGrad)"/>
+  <text x="96" y="123" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">AI ADMISSIONS</text>
+
+  <text x="85" y="156" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800">MatchToCollege Web Platform</text>
+  <text x="85" y="180" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Intelligent college matching, compare 1,200+ universities, admission counseling &amp; scholarship tracking.</text>
+
+  <!-- Search & Recommendation Bar -->
+  <rect x="85" y="196" width="380" height="20" rx="4" fill="#172554"/>
+  <text x="95" y="210" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">🔍 Search Online MBA, B.Tech, Global Universities, Accreditations...</text>
+
+  <!-- Right side metric badges -->
+  <rect x="535" y="112" width="180" height="42" rx="8" fill="#111c38" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="548" y="130" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600">STUDENTS COUNSELED</text>
+  <text x="548" y="148" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">50,000+ Students</text>
+
+  <rect x="535" y="162" width="180" height="42" rx="8" fill="#111c38" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="548" y="180" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600">PARTNER INSTITUTIONS</text>
+  <text x="548" y="198" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">1,200+ Universities</text>
+
+  <!-- Bottom 3 Feature Cards (College Comparison & Degree Cards) -->
+  <!-- Card 1 -->
+  <rect x="65" y="242" width="210" height="135" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <rect x="78" y="256" width="34" height="24" rx="4" fill="#1d4ed8"/>
+  <text x="84" y="272" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">UGC</text>
+  <text x="122" y="272" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Online Degrees</text>
+  <text x="78" y="304" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Accredited Distance Edu</text>
+  <text x="78" y="322" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• MBA, MCA, B.Tech, BBA</text>
+  <text x="78" y="340" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• EMI &amp; Scholarship Filters</text>
+  <rect x="78" y="354" width="184" height="14" rx="3" fill="#1e293b"/>
+  <text x="84" y="364" fill="#38bdf8" font-family="monospace" font-size="9">Rankings &amp; Placement Data</text>
+
+  <!-- Card 2 -->
+  <rect x="295" y="242" width="210" height="135" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <rect x="308" y="256" width="34" height="24" rx="4" fill="#0369a1"/>
+  <text x="316" y="272" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">AI</text>
+  <text x="352" y="272" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Smart Match</text>
+  <text x="308" y="304" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Profile &amp; Budget Matching</text>
+  <text x="308" y="322" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Side-by-Side Comparison</text>
+  <text x="308" y="340" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Instant Eligibility Check</text>
+  <rect x="308" y="354" width="184" height="14" rx="3" fill="#1e293b"/>
+  <text x="314" y="364" fill="#38bdf8" font-family="monospace" font-size="9">AI Recommendation Engine</text>
+
+  <!-- Card 3 -->
+  <rect x="525" y="242" width="210" height="135" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <rect x="538" y="256" width="34" height="24" rx="4" fill="#047857"/>
+  <text x="544" y="272" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">API</text>
+  <text x="582" y="272" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Fast Backend</text>
+  <text x="538" y="304" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Scalable REST Endpoints</text>
+  <text x="538" y="322" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• Redis In-Memory Cache</text>
+  <text x="538" y="340" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">• BullMQ Background Tasks</text>
+  <rect x="538" y="354" width="184" height="14" rx="3" fill="#1e293b"/>
+  <text x="544" y="364" fill="#34d399" font-family="monospace" font-size="9">Node.js + Redis Architecture</text>
+
+  <!-- Footer Tech Stack Badges -->
+  <rect x="65" y="392" width="80" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="75" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Next.js</text>
+
+  <rect x="153" y="392" width="76" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="163" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Node.js</text>
+
+  <rect x="237" y="392" width="86" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="247" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">MongoDB</text>
+
+  <rect x="331" y="392" width="66" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="341" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Redis</text>
+
+  <rect x="405" y="392" width="96" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="415" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Tailwind CSS</text>
+
+  <rect x="509" y="392" width="102" height="26" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="519" y="409" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">REST APIs</text>
+
+  <rect x="619" y="392" width="116" height="26" rx="6" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+  <text x="629" y="409" fill="#86efac" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Live Website ↗</text>
+</svg>

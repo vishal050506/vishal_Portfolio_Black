@@ -17,6 +17,7 @@ import app from "./app.png";
 import rag from "./rag.svg";
 import jobqueue from "./jobqueue.svg";
 import matchtocollege from "./matchtocollege.svg";
+import about_laptop from "./about_laptop.jpg";
 
 export const assets = {
   logo,
@@ -33,5 +34,6 @@ export const assets = {
   rag,
   jobqueue,
   matchtocollege,
+  about_laptop,
   logos: [Image1, Image2, Image3, Image4],
 };

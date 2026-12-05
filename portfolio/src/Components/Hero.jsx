@@ -14,7 +14,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="text-center flex flex-col gap-4 md:gap-0 mt-36 sm:mt-40 md:mt-45 px-4">
+    <div className="text-center flex flex-col gap-4 md:gap-0 mt-6 sm:mt-10 md:mt-15 px-4">
       {/* Live Availability Status Pill */}
       <div className="flex justify-center mb-4 sm:mb-6">
         <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium shadow-[0_0_20px_rgba(16,185,129,0.15)] backdrop-blur-sm">

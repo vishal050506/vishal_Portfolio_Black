@@ -1,5 +1,5 @@
 import React from "react";
-import Hero from "../Components/Hero";
+// import Hero from "../Components/Hero";
 import Carousel from "../Components/Caursal";
 import AboutMe from "../Components/About";
 import Chooseme from "../Components/Chooseme";
@@ -15,7 +15,7 @@ import SocialHeader from "../Components/SocialHeader";
 const Home = () => {
   return (
     <div>
-      <Hero />
+      {/* <Hero /> */}
       <AboutMe />
       <Carousel />
       <Chooseme />

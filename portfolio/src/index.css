@@ -16,6 +16,16 @@ body{
   display: none;
 }
 
+html.light-mode {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+html.light-mode img,
+html.light-mode video,
+html.light-mode nav {
+  filter: invert(1) hue-rotate(180deg);
+}
+
 .tag-box {
   position: relative;
   width: 8.5rem;
